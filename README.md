@@ -36,6 +36,7 @@ Amazon S3 is an object storage service provided by AWS that stores large amounts
 - Versioning
 - Lifecycle Management
 - Encryption
+<img width="905" height="711" alt="Screenshot 2026-12-02 084512" src="https://github.com/user-attachments/assets/d30c5a98-d39d-4aa1-ae4d-5f0b47ad3d9c" />
 
 ---
 
