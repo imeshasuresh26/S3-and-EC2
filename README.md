@@ -94,6 +94,8 @@ student-cloud-storage-001/
 
 ### Output
 The Amazon S3 bucket was created successfully, and the files were uploaded.
+<img width="1197" height="615" alt="image" src="https://github.com/user-attachments/assets/1e13bda9-85ca-41c8-b74a-fe7c7fa27a82" />
+<img width="1057" height="570" alt="image" src="https://github.com/user-attachments/assets/7e9939a7-a967-4b19-bf42-7b98e7d66454" />
 
 ---
 
@@ -154,6 +156,7 @@ Running
 
 ### Output
 The EC2 instance was launched successfully.
+<img width="1207" height="532" alt="image" src="https://github.com/user-attachments/assets/e61467bc-9bcb-4766-81e3-fa4e29c7770e" />
 
 ---
 
@@ -215,6 +218,8 @@ Stopped
 The EC2 instance was stopped successfully.
 
 ---
+<img width="1075" height="502" alt="image" src="https://github.com/user-attachments/assets/7f9b1a0d-1355-4435-b681-631b458a2ac7" />
+
 
 ## Logging Out of AWS
 
